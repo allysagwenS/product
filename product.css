@@ -1,0 +1,78 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: antiquewhite;
+
+}
+
+header {
+    text-align: center;
+    padding-top: 10px;
+    
+}
+
+input {
+    border-radius: 7px;
+    border-color: wheat;
+    background-color: rgb(204, 233, 188);
+    margin-bottom: 10px;
+    margin-left: 240px;
+    color: rgb(0, 0, 0);
+    padding-bottom: 4px;
+    padding-top: 4px;
+}
+
+input:hover {
+    background-color: rgb(168, 209, 146);
+
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    border-radius: 20px;
+}
+
+/* Product and cart boxes */
+.products, .cart {
+    flex: 1;
+    border: 2px solid #d880d8;
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+
+/* Each product card */
+.product {
+    border: 1px solid #e06262;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+/* Buttons */
+button {
+    padding: 5px 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    border-color: #6756ca;
+    background-color: #aea3ec;
+}
+button:hover {
+    background-color: #8578d3;
+}
+
+/* Cart items */
+.cart-item {
+    border-bottom: 1px solid #f764ad;
+    padding: 5px 0;
+
+}
+
+/* Cart counter badge */
+.badge {
+    background: rgb(192, 130, 162);
+    color: white;
+    padding: 3px 8px;
+    border-radius: 20%;
+}

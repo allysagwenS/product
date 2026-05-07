@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Add to Cart</title>
+    <link rel="shortcut icon" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/icons/Finance/shopping-cart-2-line.svg" type="image/x-icon">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <header>
+        <h1>RANDOM STORE</h1>
+    </header>
+
+<!-- SEARCH  -->
+    <input class="search" type="text" id="search" placeholder="Search for Product..." onkeyup="searchProduct()">
+
+<div class="container">
+
+<!-- PRODUCT SECTION  -->
+    <div class="products">
+        <h2>Buy your Products Here</h2>
+        <div id="productList"></div>
+    </div>
+
+<!-- CART SECTION  -->
+    <div class="cart">
+        <h2>Your Cart <span id="cartCount" class="badge">0</span></h2>
+        <div id="cartItems"></div>
+        <h3 id="total">Total: ₱0</h3>
+
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+</div>
+
+<script src="product.js"></script>
+</body>
+</html>
